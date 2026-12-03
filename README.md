@@ -1,113 +1,91 @@
-<div align="center">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td width="30%" valign="top">
 
-<img src="https://raw.githubusercontent.com/Boryac/Boryac/main/assets/banner.png" alt="BORV — boryac.me" width="100%" />
+<img src="./assets/avatar.png" width="180" height="180" alt="Boryac">
 
-**黄博弈 · BORV** — AI × 商务拓展
+<h2>Boryac</h2>
 
-把检索和系统做出来，也把内容和增长跑起来。
+<sub>@Boryac · BORV</sub>
 
-[boryac.me](https://boryac.me) · [yikang.boryac.me](https://yikang.boryac.me) · [18 条档案](https://boryac.me)
+<p>Thank you for following me.</p>
 
-</div>
+<p>
+<a href="https://github.com/Boryac?tab=followers"><img src="https://img.shields.io/badge/Followers-0-6e7781?style=flat-square&amp;logo=github&amp;logoColor=white" alt="0 followers"></a>
+<a href="https://github.com/Boryac?tab=following"><img src="https://img.shields.io/badge/Following-0-6e7781?style=flat-square&amp;logo=github&amp;logoColor=white" alt="0 following"></a>
+</p>
 
----
+<h3>Connect</h3>
 
-## 一、
+<p>
+<a href="https://boryac.me"><img src="https://img.shields.io/badge/Website-boryac.me-0969da?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Website"></a><br>
+<a href="https://github.com/Boryac"><img src="https://img.shields.io/badge/GitHub-Boryac-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub"></a><br>
+<a href="mailto:huangboryac@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-6e7781?style=flat-square" alt="Email"></a>
+</p>
 
-### 1 · 检索与应答系统
+<h3>Signals</h3>
 
-面向美团度假与闲鱼来客的多平台客服场景，三个月攒下 **1.4 万条**工单，可用语料只有这些；平台不允许系统直连订单库，客服也不接受把不确定的答复发给客人。
+<p>
+<img src="https://img.shields.io/badge/92.4%25-retrieval%20accuracy-0969da?style=flat-square" alt="92.4% retrieval accuracy"><br>
+<img src="https://img.shields.io/badge/14k-support%20tickets-1a7f37?style=flat-square" alt="14k support tickets"><br>
+<img src="https://img.shields.io/badge/479-tests-8250df?style=flat-square" alt="479 tests"><br>
+<img src="https://img.shields.io/badge/1.69s-cold%20start-9a6700?style=flat-square" alt="1.69s cold start"><br>
+<img src="https://img.shields.io/badge/0-LLM%20calls-6e7781?style=flat-square" alt="0 LLM calls">
+</p>
 
-- 工单做成语义索引 → 检索 → 重排 → 每条候选打分，阈值定在 **0.62**
-- 离线集 **n=800** 上准确率 **92.4%**，关键词基线 **78.1%**
-- 上线首 6 周承接 **75%** 入站咨询，人工复核从每天 **40 条**降到 **12 条**，误答投诉 **3 起**
-- 阈值上下都试过：下调到 **0.5** 误答率到 **9%**，抬到 **0.7** 拒答率过 **20%**
+</td>
+<td width="70%" valign="top">
 
-> 一次真实失败：最初让模型直接生成答复，两周内它在退改规则上把两个平台的条款混在一起，误答率从 **4%** 抬到 **11%** —— 整版下线，改成答案只从历史语料取、模型只做召回与排序，找不到就拒答。这一段写在 [X-001 档案](https://boryac.me) 里。
+<sub>Boryac / README.md &nbsp;·&nbsp; EN</sub>
 
-技术栈：Python / 全文与向量混合检索 / Cross-Encoder 重排 / 阈值拒答 / 降级分支。
+<h1>Retrieval systems and product software.</h1>
 
-### 2 · 产品工程
+<p>I build retrieval systems and the product software around them. Recent work includes a support answer engine built on 14,000 tickets from Meituan Vacation and Xianyu. On an 800-case offline set it reached 92.4% accuracy, against 78.1% for keyword search. It handled 75% of inbound questions in its first six weeks and cut manual review from 40 cases a day to 12.</p>
 
-[弈康 YiKang](https://yikang.boryac.me) 是面向家庭健康信息整理的导诊系统：一个 FastAPI 服务端同时支撑 Windows 桌面端与微信小程序，三端共用 1 套接口契约。
+<p><strong>YiKang</strong> is a family health triage system with one FastAPI backend behind a Windows client and a WeChat Mini Program. It starts in 1.69 s, ships as a 114 MB installer, and has 479 tests. <strong>AutoBookForge</strong> turns plain TXT into EPUB3, MOBI and AZW3 with rule-based parsing and correction, and runs without an LLM by default.</p>
 
-- 桌面端冷启动 **1.69 s**，安装包 **114 MB**（三次打包裁剪，去掉 2 个冗余依赖）
-- **479 项测试**覆盖检索、降级与权限分支，回归每 2 周一轮
-- 无密钥时进入降级状态并**如实标注**，四段问答仍能跑通
-- 医务科看板实测：平均对话 **112.1 分钟**、知识库命中率 **85.7%**、转人工率 **7.4%**、首字延迟 **5,673 ms**、吐字 **77.0 字/秒**（63 轮次 / 128 次采样）
+<p><a href="https://boryac.me">Website</a> · <a href="https://github.com/Boryac">GitHub</a> · <a href="https://github.com/Boryac?tab=repositories">All projects</a> · <a href="#data-notes">Data notes</a></p>
 
-> 另一次失败：早期给回答加了自动转诊建议，试跑 3 天它把普通感冒推到呼吸科专家号，**26 例里 7 例导错科室**。整版下线，改成只给科室范围与就诊准备，是否转诊由导诊台医生决定。
+<hr>
 
-技术栈：Electron + Vue 3 + FastAPI / 权限切 8 类角色 / 草稿→审核→生效三段知识库 / RAG 降级设计。
+<h3>Overview</h3>
 
-### 3 · 增长与内容
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/overview-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/overview-light.svg">
+  <img src="./assets/overview-light.svg" width="100%" alt="11 public repositories: 0 stars, 0 forks, 0 followers, 121 commits">
+</picture>
 
-- **县域商户基线盘点**：扫街拜访 **80 家**餐饮与民宿（**5 个片区**、每户平均 2 次回访），用一张 **21 字段**的盘点表记录线上曝光、点评内容与核销方式。字段从首版 40 多个砍到 21，缺项率从 **52%** 降到 **5%**；据此把商户分成三类，签约 **21 家（26%）**，首月后续约 **13 家**，续约率 **62%**。
-- **内容账号运营**：一年发布 **60 篇**，单篇最高阅读 **3.2 万**，平均收藏率 **8.7%**（n=60），涨粉 **1,900**，零付费推广。60 篇里带清单的 **12 篇**吃掉了 **40%** 的收藏；招聘季前后阅读量是平时的 **2 倍多**。
-- **GTM 打包**：把县域文旅资源做成可售卖产品，以党建团建与文化体验切入，联动景区与酒店议价锁定资源。
+<h3>Language mix &amp; contributions</h3>
 
-技术栈：RFM 分层 / 漏斗与线索分级 / 抽样盘点方法论 / 内容选题机制。
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/charts-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/charts-light.svg">
+  <img src="./assets/charts-light.svg" width="100%" alt="Language mix: Python 24.3%, HTML and CSS 49.0%, TeX 14.6%, JavaScript and TypeScript 12.0%, other 0.2%. Contributions: 121 commits, 0 pull requests, 0 issues.">
+</picture>
 
----
+<h3>Repositories</h3>
 
-## 二、
+<p><strong><a href="https://github.com/Boryac/autobookforge">autobookforge</a></strong> <sub>★ 0 · Oct 2026</sub><br>
+<sub>A rule-driven ebook engine: encoding detection, chapter parsing, dual correction, EPUB3/MOBI/AZW3 output. No LLM required by default.</sub></p>
 
-### boryac.me 
+<p><strong><a href="https://github.com/Boryac/boryac-me">boryac-me</a></strong> <sub>★ 0 · Nov 2026</sub><br>
+<sub>The build pipeline behind boryac.me. One command runs plates → build → assets → fonts → perf, with byte-identical output.</sub></p>
 
-一条命令 `node tools/make.mjs` 跑完 `plates → build → assets → fonts → perf`，**每次输出逐字节一致**。
+<p><strong><a href="https://github.com/Boryac/cognitivecomputing-firm">cognitivecomputing-firm</a></strong> <sub>★ 0 · Oct 2026</sub><br>
+<sub>A company-shaped multi-role agent workflow with G0-G11 gates and a Red Team veto. Auditable and rollback-capable.</sub></p>
 
-| 指标 | 数值 | 怎么验 |
-|---|---|---|
-| 档案条目 | **18** 条（`X-001`～`X-018`） | `ls archives/ \| wc -l` → 18 |
-| 示例图版 | **40** 张（`media/xNNN/NN.jpg`，2000×1250 JPEG） | `tools/media/pages.json` 求和 |
-| 影像通道 | **2** 条 H.264 720p：`x017.mp4` 4,464,052 B / `x018.mp4` 2,475,204 B | `ls -l videos/` |
-| 首屏 HTML | **57,818 B**（gzip 传输） | `curl -H 'Accept-Encoding: gzip' -sI https://boryac.me` |
-| 关键路径合计 | **629.6 KiB**（HTML + JS + CSS + 3 字体，全 gzip） | 6 个请求 `size_download` 求和 |
-| SW 预缓存 | **9** 个文件（图片/字体 runtime 分级，视频不进缓存） | `sw.js` 的 `CORE` 数组 |
-| 字体切片 | `@font-face` **100** 条（与 CSS 文件数 1 对齐，未超上限） | `grep -c @font-face assets/*.css` |
-| 构建脚本 | **23** 个 `.mjs` + 211 行 `plates.py`，共 **3,424** 行 | `find tools -name '*.mjs'` |
+<p><strong><a href="https://github.com/Boryac/dsh-job-copilot-codex-pack">dsh-job-copilot-codex-pack</a></strong> <sub>★ 0 · Nov 2026</sub><br>
+<sub>A DSH desktop job-fit plugin. Resume, JD and company name in; an evidence-traced match report out.</sub></p>
 
-**安全基线**：
+</td>
+</tr>
+</table>
 
-```
-Content-Security-Policy: default-src 'self'; img-src 'self' data: blob:; font-src 'self';
-  frame-ancestors 'none'; base-uri 'self'; form-action 'self'
-Strict-Transport-Security: max-age=31536000; includeSubDomains
-X-Frame-Options: DENY
-X-Content-Type-Options: nosniff
-Referrer-Policy: strict-origin-when-cross-origin
-Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
-```
+### Data notes
 
-全站零第三方请求：字体、图标、脚本、图片全部自托管。
+GitHub figures were read from the GitHub API on 3 Dec 2026. Commit counts are the sum of default-branch histories across the seven non-fork public repositories. Language shares come from GitHub Linguist byte counts across the same repositories. Private repositories are excluded. Project metrics are quoted from each project's README.
 
-### 其它仓库
+Earlier work in merchant research, content operations and GTM packaging is archived at [boryac.me](https://boryac.me).
 
-| 仓库 | 语言 | 文件数 | 是什么 |
-|---|---|---|---|
-| [autobookforge](https://github.com/Boryac/autobookforge) | Python 437 KB / HTML 111 KB | **97** | TXT 精排电子书生产引擎：编码检测、章节识别、双纠错、EPUB3/MOBI/AZW3 输出，**规则驱动、零 LLM API 依赖**。本地 11,972 行 Python |
-| [boryac-me](https://github.com/Boryac/boryac-me) | JavaScript 122 KB / Python 9 KB | **48** | 本页背后的构建管线与 18 条档案数据 |
-| [cognitivecomputing-firm](https://github.com/Boryac/cognitivecomputing-firm) | Python 157 KB | **69** | 公司化多角色工作流技能：每次输入登记工单，按职能/角色/流程/门禁/风格法执行，产出可审计、可回滚。**G0–G11 门禁 + Red Team 否决权** |
-| [PinHaoTUpyEasy](https://github.com/Boryac/PinHaoTUpyEasy) | Python 39 KB | — | 反色拼图小工具：分块分散 + 混合叠加（Screen / Multiply） |
-| [tabler](https://github.com/Boryac/tabler) · [tremor](https://github.com/Boryac/tremor) · [LibreChat](https://github.com/Boryac/LibreChat) | fork | — | 上游开源项目的中文后台适配与界面取证，本地化改动集中在 `docs/zh-CN.md` 与 `extra/`，**保留上游许可证与版权声明**，便于随上游 rebase |
-
----
-
-## 三、工作方式
-
-**先建可测量的基线，再改，改完复测**。
-
-1. **数字必须有出处** —— 图上、文档里、README 里的每个数字都要能追到源文件或命令输出；追不到就删掉，而不是改小。
-2. **门禁要 fail-closed** —— 测不出来按失败处理，不许"无法测量"静默变成 PASS。这条吃过亏：对比度检查器曾把解析不了的色值记为"未验证"，整站违规全部消失，规则误报通过。
-3. **幂等与可复现** —— 构建两次产物逐字节一致；截图关动画、固定 DPR 与 locale、等字体就绪。
-4. **隐私先于发布** —— 上传前跑三道审计：密钥/凭据、本地路径与内部代号、PII 与高熵串。图片里的第三方 logo、真实姓名、访客 IP 一律打码或换图，且不可逆。
-
----
-
-## 四、联系
-
-**huangboryac@gmail.com**
-
-许可：本仓库构建脚本以 MIT 发布。页面基底与美术资源来自 [KIRAHOOK-CV-Web](https://github.com/kirahook/KIRAHOOK-CV-Web)（MIT），已保留原始版权声明与站内致谢；第三方字体按其自身许可随包分发，未做二次修改。
-
-<div align="center"><sub>© 2027 黄博弈 · BORV</sub></div>
+<sub>© 2026 Boryac · BORV</sub>
