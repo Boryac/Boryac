@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="24" viewBox="0 0 300 24" role="img" aria-label="检索系统与产品软件。">
+  <style>
+    text { font-family: ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif; font-size: 16px; font-weight: 600; fill: #171717; }
+    @media (prefers-color-scheme: dark) { text { fill: #fafafa; } }
+  </style>
+  <text x="0" y="17">检索系统与产品软件。</text>
+</svg>
