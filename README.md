@@ -1,6 +1,6 @@
 <div lang="en">
 <p align="right">
-  <img align="left" src="./assets/hero-identity.svg" alt="Boryac" width="260">
+  <img align="left" src="./assets/hero-identity.svg" alt="Boryac" width="180">
   <small><strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a></small>
   <br clear="all">
 </p>
